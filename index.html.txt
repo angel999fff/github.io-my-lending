@@ -1,0 +1,79 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI & IT Решения для бизнеса | Увеличение продаж</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+    <!-- Канвас для падающих снежинок -->
+    <canvas id="snow-canvas"></canvas>
+
+    <!-- Шапка -->
+    <header class="header">
+        <div class="logo">NEXT<span>GEN</span> IT</div>
+        <a href="#audit-form" class="nav-btn">Бесплатный разбор</a>
+    </header>
+
+    <!-- Главный экран (Hero) -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="badge">🔥 Тренд 2026: Автоматизация на базе ИИ</div>
+            <h1>Увеличим ваши продажи на <span class="gradient-text">40% за 14 дней</span> с помощью AI-сотрудников</h1>
+            <p>Внедряем умных чат-ботов, автоворонки и парсинг клиентов. Замените рутину алгоритмами, которые не спят и не просят зарплату.</p>
+            <a href="#audit-form" class="cta-btn main-pulse">Рассчитать выгоду для бизнеса</a>
+        </div>
+    </section>
+
+    <!-- Блок востребованных услуг -->
+    <section class="services">
+        <h2>Что сейчас приносит максимум денег</h2>
+        <div class="cards-grid">
+            <div class="card card-pink">
+                <div class="card-icon">🤖</div>
+                <h3>AI-менеджер по продажам</h3>
+                <p>Обученный на вашей базе знаний ИИ. Отвечает клиентам за 3 секунды в Telegram и WhatsApp, закрывает возражения и доводит до оплаты.</p>
+                <span class="tag">Хит продаж</span>
+            </div>
+            <div class="card card-blue">
+                <div class="card-icon">🎯</div>
+                <h3>Умный парсинг лидов</h3>
+                <p>Собираем горячую базу клиентов, которые прямо сейчас ищут ваши услуги в соцсетях и на картах, и прогреваем их авто-рассылкой.</p>
+                <span class="tag">Быстрый старт</span>
+            </div>
+            <div class="card card-green">
+                <div class="card-icon">⚡</div>
+                <h3>Веб-приложения (Mini Apps)</h3>
+                <p>Полноценные интернет-магазины и сервисы записи прямо внутри Telegram без необходимости скачивать приложения.</p>
+                <span class="tag">Высокая конверсия</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Форма захвата (Лид-магнит) -->
+    <section id="audit-form" class="form-section">
+        <div class="form-container">
+            <h2>Получите <span class="gradient-text">бесплатный IT-аудит</span> и демо-бота</h2>
+            <p>Оставьте контакт. Наш алгоритм проанализирует ваш сайт/соцсети и отправит PDF-стратегию роста прямо в Telegram.</p>
+            
+            <form id="leadForm">
+                <div class="input-group">
+                    <input type="text" id="userName" placeholder="Ваше имя" required>
+                </div>
+                <div class="input-group">
+                    <input type="text" id="userContact" placeholder="Ваш Telegram (@username) или Телефон" required>
+                </div>
+                <button type="submit" id="submitBtn" class="cta-btn submit-btn">
+                    Получить аудит и бонус 🚀
+                </button>
+            </form>
+            <div id="statusMessage" class="status-msg"></div>
+            <p class="privacy">Нажимая кнопку, вы перейдете в нашего Telegram-бота для получения материалов.</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
